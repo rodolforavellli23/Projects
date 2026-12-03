@@ -10,3 +10,11 @@
 
 ;; Automatically start Eglot whenever you open a Common Lisp file
 (add-hook 'lisp-mode-hook 'eglot-ensure)
+
+;; Set Emacs internal language environment (character sets, input methods, etc.)
+(set-language-environment "English")
+
+;; Override system locale environment variables for Emacs and its subprocesses
+(setenv "LANG" "en_US.UTF-8")
+(setenv "LC_ALL" "en_US.UTF-8")
+(setenv "LC_TIME" "en_US.UTF-8") ;; Controls date/time formatting (e.g., Org-mode timestamps)
