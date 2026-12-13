@@ -383,4 +383,6 @@ Note: replace [PROGRAM_NAME] with the name of the program runtime to be killed.
     =% to indent everything inside () or {} when the cursor is on top on the ( or { character
     == at the start of a line to indent that line
 
+57) To update ollama run the install script again:
 
+	$ curl -fsSL https://ollama.com/install.sh | sh    
