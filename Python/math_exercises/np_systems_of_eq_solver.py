@@ -262,7 +262,7 @@ elif choice == "3x3":
                                    (np_transpose_of_cofactor_matrix[0][2] / det_input)], #  End of first line
                                   [(np_transpose_of_cofactor_matrix[1][0] / det_input), 
                                    (np_transpose_of_cofactor_matrix[1][1] / det_input), 
-                                   (np_transpose_of_cofactor_matrix[1][2] / det_input)], # End of second line
+                                   (np_transpose_of_cofactor_matrix[1][2] / det_input)], #  End of second line
                                   [(np_transpose_of_cofactor_matrix[2][0] / det_input), 
                                    (np_transpose_of_cofactor_matrix[2][1] / det_input), 
                                    (np_transpose_of_cofactor_matrix[2][2] / det_input)]] #  End of third line
@@ -272,7 +272,7 @@ elif choice == "3x3":
     sp_inverse_matrix = sp.Matrix(np_inverse_matrix).applyfunc(lambda x: sp.nsimplify(x, rational=True))
     str_out_4 = textwrap.indent((sp.pretty(sp_inverse_matrix)), (f"{' ':<4}"))
 
-    # # Find the result of the Incognitae matrix by multiplying A^-1 @ B (IN PROGRESS)
+    # # Find the result of the Incognitae matrix by multiplying A^-1 @ B
     np_incognitae_matrix = np_inverse_matrix @ np_resultants_matrix
     sp_incognitae_matrix = sp.Matrix(np_incognitae_matrix).applyfunc(lambda x: sp.nsimplify(x, rational=True))
 
