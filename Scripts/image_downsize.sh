@@ -23,12 +23,12 @@ MESSAGE_4="" ### Usage of this script
 MESSAGE_4+="\n${PAD}Usage of this script: <this_script> <valid_file_path> <operation>\n"
 MESSAGE_4+="\n${PAD}You must also be at the directory where the file is located."
 MESSAGE_4+="\n${PAD}Do not use any special or escape characters."
-MESSAGE_4+="\n${PAD}This script depends on having the ImageMagick programs installed on your machine."
+MESSAGE_4+="\n${PAD}This script depends on having both ImageMagick AND the XDG portals on your machine."
 MESSAGE_4+="\n${PAD}Please choose an operation from 1 to 4:"
 MESSAGE_4+="\n${PAD}${PAD}* Option 1, JPG Downsizing"
 MESSAGE_4+="\n${PAD}${PAD}* Option 2, PNG Downsizing"
 MESSAGE_4+="\n${PAD}${PAD}* Option 3, WebP Downsizing"
-MESSAGE_4+="\n${PAD}${PAD}* Option 4, Large JPG Downsizing"
+MESSAGE_4+="\n${PAD}${PAD}* Option 4, Large JPG Downsizing (OBS: Only works with jpg as input)"
 MESSAGE_4+="\n"
 
 ## Input
@@ -40,7 +40,7 @@ OUTPUT_FILE=$(echo ${SOURCE_FILE} | cut -d"." -f1)
 STATUS=0
 
 ## Output directory
-OUTPUT_DIR="${HOME}/Imagens/downsized"
+OUTPUT_DIR="$(xdg-user-dir PICTURES)/downsized"
 
 ### Check if the correct OUTPUT_DIR exists, otherwise create it
 if [ ! -d "${OUTPUT_DIR}" ]; then
