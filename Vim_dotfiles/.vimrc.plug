@@ -15,4 +15,7 @@ Plug 'teal-language/vim-teal'
 " Elixir syntax highlighting
 Plug 'elixir-editors/vim-elixir'
 
+" TOML syntax highlighting
+Plug 'cespare/vim-toml'
+
 call plug#end()

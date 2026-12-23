@@ -10,8 +10,7 @@ set mouse=a
 " Enable relative numbers
 set relativenumber
 
-syntax enable
-
+" The color scheme I like
 colorscheme retrobox
 
 " Set status bar
@@ -20,7 +19,12 @@ set laststatus=2
 " Encoding
 set encoding=UTF-8
 
+" Plugins
 filetype plugin indent on
+syntax on
+
+" Custom TOML file configuration
+autocmd BufNewFile,BufRead *.custom-ext setfiletype toml
 
 " Call ~/.vim.plug file
 if filereadable(expand("~/.vimrc.plug"))
