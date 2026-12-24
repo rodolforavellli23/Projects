@@ -22,5 +22,5 @@ BEGIN {
 	version = substr(output, 1, 13);
 
 	# Text Output
-	printf "\n" pad one " " two " From " version "\n";
+	printf "\n" pad one " " two " From " version "\n\n";
 } 
